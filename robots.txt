@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://peixeweb.github.io/carpenter/sitemap.xml
